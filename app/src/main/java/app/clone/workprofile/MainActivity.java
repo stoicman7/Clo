@@ -3,6 +3,7 @@ package app.clone.workprofile;
 import android.app.Activity;
 import android.app.admin.DevicePolicyManager;
 import android.content.ActivityNotFoundException;
+import android.content.ComponentName;
 import android.content.ClipData;
 import android.content.Context;
 import android.content.Intent;
