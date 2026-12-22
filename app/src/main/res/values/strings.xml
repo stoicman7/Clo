@@ -1,4 +1,4 @@
 <resources>
     <string name="app_name">Clone</string>
-    <string name="admin_description">Creates and manages Clone's separate Android work profile.</string>
+    <string name="admin_description">Creates and manages Clone\'s separate Android work profile.</string>
 </resources>
